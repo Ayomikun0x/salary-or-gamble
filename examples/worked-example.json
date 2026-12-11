@@ -1,0 +1,99 @@
+{
+  "coin": {
+    "id": "jupiter-exchange-solana",
+    "name": "Jupiter",
+    "symbol": "JUP",
+    "market_cap_rank": 82,
+    "solana_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+  },
+  "offer": {
+    "raw": "$800/month in JUP, 6-month cliff, monthly vesting",
+    "ticker": "JUP",
+    "amount": 800.0,
+    "currency": "USD",
+    "denomination": "fiat",
+    "vesting": {
+      "cliff_months": 6,
+      "vest_months": null
+    },
+    "cadence": "monthly"
+  },
+  "as_of": "2026-12-11T10:31:57+00:00",
+  "history_days": {
+    "USD": 366,
+    "GBP": 366
+  },
+  "volume_24h_usd": 36570246,
+  "market_cap_usd": 632859700,
+  "currencies": {
+    "USD": {
+      "token_price_now": 0.1906633403396644,
+      "tokens_per_payday_at_today_price": 4195.877396120354,
+      "current_salary_value": 799.9999999999999,
+      "worst_30d_drop_pct": -41.5813798736933,
+      "worst_30d_window": "11 May 2026 \u2192 10 Jun 2026",
+      "salary_if_worst_30d_repeated": 467.34896101045354,
+      "median_monthly_outcome": 813.5363975651344,
+      "worst_monthly_outcome": 467.3489610104535,
+      "best_monthly_outcome": 1347.2732288889156,
+      "windows_tested": 336,
+      "cliff": {
+        "days": 180,
+        "worst_drop_pct": -28.533783139015444,
+        "window": "12 Dec 2025 \u2192 10 Jun 2026",
+        "salary_if_repeated": 571.7297348878764
+      },
+      "floor": {
+        "floor": 600,
+        "windows_below": 32,
+        "share_below_pct": 9.523809523809524
+      }
+    },
+    "GBP": {
+      "token_price_now": 0.14776591691387267,
+      "tokens_per_payday_at_today_price": 4195.877396120354,
+      "current_salary_value": 620.0076706959167,
+      "worst_30d_drop_pct": -40.610053802216875,
+      "worst_30d_window": "11 May 2026 \u2192 10 Jun 2026",
+      "salary_if_worst_30d_repeated": 368.2222220484333,
+      "median_monthly_outcome": 630.6272588881004,
+      "worst_monthly_outcome": 368.2222220484333,
+      "best_monthly_outcome": 1068.3502849758663,
+      "windows_tested": 336,
+      "cliff": {
+        "days": 180,
+        "worst_drop_pct": -28.527379827150657,
+        "window": "12 Dec 2025 \u2192 10 Jun 2026",
+        "salary_if_repeated": 443.1357275190231
+      },
+      "floor": {
+        "floor": 470,
+        "windows_below": 35,
+        "share_below_pct": 10.416666666666666
+      }
+    }
+  },
+  "salary_vs_volume_pct": 0.002187570737150633,
+  "negotiation": [
+    {
+      "question": "On what date and at what price source is the token amount fixed?",
+      "because": "If you sell 30 days after payday, the worst 30-day move of the past year (-42%, 11 May 2026 \u2192 10 Jun 2026) would have cut the salary to $467."
+    },
+    {
+      "question": "Can the 6-month cliff be shortened, or part of the salary paid in stablecoins during it?",
+      "because": "Over the worst 180-day window of the past year the token fell 29% (12 Dec 2025 \u2192 10 Jun 2026) \u2014 locked pay would have shrunk to $572 before you could sell."
+    },
+    {
+      "question": "Is a stablecoin (USDC) option available for part or all of the salary?",
+      "because": "It removes the token-price risk measured above entirely for that portion."
+    },
+    {
+      "question": "Is there a review clause if the token falls more than an agreed %?",
+      "because": "The token's worst 30-day drop in the past year was 42% \u2014 a trigger clause prices that risk explicitly instead of leaving it with you."
+    },
+    {
+      "question": "When exactly is payday, and is payment on-chain to my own wallet?",
+      "because": "Your salary is 0.002% of 24h trading volume, so selling should be feasible \u2014 timing still matters on thin days."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+cache/*.json
+data/watchers.json
+data/alerts.log
+.env
+__pycache__/
